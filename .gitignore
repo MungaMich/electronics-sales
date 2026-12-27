@@ -1,0 +1,11 @@
+# The licence of the source files is not confirmed
+/data/*.csv
+/dashboard/data/*.csv
+/dashboard/*.pbix
+/data/*.db
+
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+/dashboard/*.zip

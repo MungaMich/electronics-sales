@@ -1,0 +1,31 @@
+{
+  "name": "Electronics sales",
+  "dataColors": [
+    "#2a78d6",
+    "#d9622b",
+    "#7d7c76",
+    "#1b9e77",
+    "#7a5bb5",
+    "#c9a227"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#33322f",
+  "tableAccent": "#2a78d6",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#33322f"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#33322f"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 30,
+      "color": "#33322f"
+    }
+  }
+}

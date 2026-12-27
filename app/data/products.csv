@@ -1,0 +1,248 @@
+month,category,product,units,revenue
+0,Cables and batteries,AA Batteries (4-pack),27615,106041.6
+0,Cables and batteries,AAA Batteries (4-pack),30981,92633.19
+0,Cables and batteries,Lightning Charging Cable,23163,346286.85
+0,Cables and batteries,USB-C Charging Cable,23927,285927.65
+0,Headphones,Apple Airpods Headphones,15633,2344950.0
+0,Headphones,Bose SoundSport Headphones,13427,1342565.73
+0,Headphones,Wired Headphones,20520,246034.8
+0,Home appliances,LG Dryer,646,387600.0
+0,Home appliances,LG Washing Machine,666,399600.0
+0,Laptops,Macbook Pro Laptop,4724,8030800.0
+0,Laptops,ThinkPad Laptop,4126,4125958.74
+0,Phones,Google Phone,5528,3316800.0
+0,Phones,Vareebadd Phone,2067,826800.0
+0,Phones,iPhone,6845,4791500.0
+0,Screens,20in Monitor,4123,453488.77
+0,Screens,27in 4K Gaming Monitor,6238,2432757.62
+0,Screens,27in FHD Monitor,7538,1130624.62
+0,Screens,34in Ultrawide Monitor,6192,2352898.08
+0,Screens,Flatscreen TV,4812,1443600.0
+1,Cables and batteries,AA Batteries (4-pack),1423,5464.32
+1,Cables and batteries,AAA Batteries (4-pack),1595,4769.05
+1,Cables and batteries,Lightning Charging Cable,1147,17147.65
+1,Cables and batteries,USB-C Charging Cable,1280,15296.0
+1,Headphones,Apple Airpods Headphones,813,121950.0
+1,Headphones,Bose SoundSport Headphones,659,65893.41
+1,Headphones,Wired Headphones,1079,12937.21
+1,Home appliances,LG Dryer,39,23400.0
+1,Home appliances,LG Washing Machine,42,25200.0
+1,Laptops,Macbook Pro Laptop,234,397800.0
+1,Laptops,ThinkPad Laptop,217,216997.83
+1,Phones,Google Phone,317,190200.0
+1,Phones,Vareebadd Phone,125,50000.0
+1,Phones,iPhone,379,265300.0
+1,Screens,20in Monitor,215,23647.85
+1,Screens,27in 4K Gaming Monitor,312,121676.88
+1,Screens,27in FHD Monitor,419,62845.81
+1,Screens,34in Ultrawide Monitor,314,119316.86
+1,Screens,Flatscreen TV,243,72900.0
+2,Cables and batteries,AA Batteries (4-pack),1733,6654.72
+2,Cables and batteries,AAA Batteries (4-pack),1971,5893.29
+2,Cables and batteries,Lightning Charging Cable,1497,22380.15
+2,Cables and batteries,USB-C Charging Cable,1651,19729.45
+2,Headphones,Apple Airpods Headphones,1011,151650.0
+2,Headphones,Bose SoundSport Headphones,839,83891.61
+2,Headphones,Wired Headphones,1275,15287.25
+2,Home appliances,LG Dryer,38,22800.0
+2,Home appliances,LG Washing Machine,40,24000.0
+2,Laptops,Macbook Pro Laptop,276,469200.0
+2,Laptops,ThinkPad Laptop,275,274997.25
+2,Phones,Google Phone,381,228600.0
+2,Phones,Vareebadd Phone,129,51600.0
+2,Phones,iPhone,438,306600.0
+2,Screens,20in Monitor,246,27057.54
+2,Screens,27in 4K Gaming Monitor,426,166135.74
+2,Screens,27in FHD Monitor,475,71245.25
+2,Screens,34in Ultrawide Monitor,417,158455.83
+2,Screens,Flatscreen TV,313,93900.0
+3,Cables and batteries,AA Batteries (4-pack),2213,8497.92
+3,Cables and batteries,AAA Batteries (4-pack),2477,7406.23
+3,Cables and batteries,Lightning Charging Cable,1869,27941.55
+3,Cables and batteries,USB-C Charging Cable,1940,23183.0
+3,Headphones,Apple Airpods Headphones,1317,197550.0
+3,Headphones,Bose SoundSport Headphones,1195,119488.05
+3,Headphones,Wired Headphones,1663,19939.37
+3,Home appliances,LG Dryer,49,29400.0
+3,Home appliances,LG Washing Machine,64,38400.0
+3,Laptops,Macbook Pro Laptop,379,644300.0
+3,Laptops,ThinkPad Laptop,345,344996.55
+3,Phones,Google Phone,463,277800.0
+3,Phones,Vareebadd Phone,174,69600.0
+3,Phones,iPhone,538,376600.0
+3,Screens,20in Monitor,325,35746.75
+3,Screens,27in 4K Gaming Monitor,479,186805.21
+3,Screens,27in FHD Monitor,607,91043.93
+3,Screens,34in Ultrawide Monitor,521,197974.79
+3,Screens,Flatscreen TV,361,108300.0
+4,Cables and batteries,AA Batteries (4-pack),2820,10828.8
+4,Cables and batteries,AAA Batteries (4-pack),2936,8778.64
+4,Cables and batteries,Lightning Charging Cable,2367,35386.65
+4,Cables and batteries,USB-C Charging Cable,2265,27066.75
+4,Headphones,Apple Airpods Headphones,1517,227550.0
+4,Headphones,Bose SoundSport Headphones,1285,128487.15
+4,Headphones,Wired Headphones,2064,24747.36
+4,Home appliances,LG Dryer,78,46800.0
+4,Home appliances,LG Washing Machine,61,36600.0
+4,Laptops,Macbook Pro Laptop,454,771800.0
+4,Laptops,ThinkPad Laptop,390,389996.1
+4,Phones,Google Phone,580,348000.0
+4,Phones,Vareebadd Phone,220,88000.0
+4,Phones,iPhone,693,485100.0
+4,Screens,20in Monitor,392,43116.08
+4,Screens,27in 4K Gaming Monitor,566,220734.34
+4,Screens,27in FHD Monitor,736,110392.64
+4,Screens,34in Ultrawide Monitor,653,248133.47
+4,Screens,Flatscreen TV,459,137700.0
+5,Cables and batteries,AA Batteries (4-pack),2383,9150.72
+5,Cables and batteries,AAA Batteries (4-pack),2923,8739.77
+5,Cables and batteries,Lightning Charging Cable,2074,31006.3
+5,Cables and batteries,USB-C Charging Cable,2064,24664.8
+5,Headphones,Apple Airpods Headphones,1365,204750.0
+5,Headphones,Bose SoundSport Headphones,1174,117388.26
+5,Headphones,Wired Headphones,1875,22481.25
+5,Home appliances,LG Dryer,76,45600.0
+5,Home appliances,LG Washing Machine,64,38400.0
+5,Laptops,Macbook Pro Laptop,464,788800.0
+5,Laptops,ThinkPad Laptop,371,370996.29
+5,Phones,Google Phone,480,288000.0
+5,Phones,Vareebadd Phone,185,74000.0
+5,Phones,iPhone,640,448000.0
+5,Screens,20in Monitor,341,37506.59
+5,Screens,27in 4K Gaming Monitor,542,211374.58
+5,Screens,27in FHD Monitor,689,103343.11
+5,Screens,34in Ultrawide Monitor,544,206714.56
+5,Screens,Flatscreen TV,399,119700.0
+6,Cables and batteries,AA Batteries (4-pack),2093,8037.12
+6,Cables and batteries,AAA Batteries (4-pack),2161,6461.39
+6,Cables and batteries,Lightning Charging Cable,1683,25160.85
+6,Cables and batteries,USB-C Charging Cable,1672,19980.4
+6,Headphones,Apple Airpods Headphones,1165,174750.0
+6,Headphones,Bose SoundSport Headphones,979,97890.21
+6,Headphones,Wired Headphones,1473,17661.27
+6,Home appliances,LG Dryer,43,25800.0
+6,Home appliances,LG Washing Machine,55,33000.0
+6,Laptops,Macbook Pro Laptop,356,605200.0
+6,Laptops,ThinkPad Laptop,314,313996.86
+6,Phones,Google Phone,391,234600.0
+6,Phones,Vareebadd Phone,155,62000.0
+6,Phones,iPhone,532,372400.0
+6,Screens,20in Monitor,322,35416.78
+6,Screens,27in 4K Gaming Monitor,451,175885.49
+6,Screens,27in FHD Monitor,567,85044.33
+6,Screens,34in Ultrawide Monitor,455,172895.45
+6,Screens,Flatscreen TV,367,110100.0
+7,Cables and batteries,AA Batteries (4-pack),2070,7948.8
+7,Cables and batteries,AAA Batteries (4-pack),2361,7059.39
+7,Cables and batteries,Lightning Charging Cable,1806,26999.7
+7,Cables and batteries,USB-C Charging Cable,1848,22083.6
+7,Headphones,Apple Airpods Headphones,1220,183000.0
+7,Headphones,Bose SoundSport Headphones,1057,105689.43
+7,Headphones,Wired Headphones,1564,18752.36
+7,Home appliances,LG Dryer,55,33000.0
+7,Home appliances,LG Washing Machine,52,31200.0
+7,Laptops,Macbook Pro Laptop,368,625600.0
+7,Laptops,ThinkPad Laptop,319,318996.81
+7,Phones,Google Phone,410,246000.0
+7,Phones,Vareebadd Phone,146,58400.0
+7,Phones,iPhone,502,351400.0
+7,Screens,20in Monitor,327,35966.73
+7,Screens,27in 4K Gaming Monitor,483,188365.17
+7,Screens,27in FHD Monitor,605,90743.95
+7,Screens,34in Ultrawide Monitor,462,175555.38
+7,Screens,Flatscreen TV,399,119700.0
+8,Cables and batteries,AA Batteries (4-pack),1828,7019.52
+8,Cables and batteries,AAA Batteries (4-pack),2019,6036.81
+8,Cables and batteries,Lightning Charging Cable,1440,21528.0
+8,Cables and batteries,USB-C Charging Cable,1457,17411.15
+8,Headphones,Apple Airpods Headphones,1008,151200.0
+8,Headphones,Bose SoundSport Headphones,880,87991.2
+8,Headphones,Wired Headphones,1289,15455.11
+8,Home appliances,LG Dryer,46,27600.0
+8,Home appliances,LG Washing Machine,48,28800.0
+8,Laptops,Macbook Pro Laptop,298,506600.0
+8,Laptops,ThinkPad Laptop,274,273997.26
+8,Phones,Google Phone,361,216600.0
+8,Phones,Vareebadd Phone,143,57200.0
+8,Phones,iPhone,439,307300.0
+8,Screens,20in Monitor,261,28707.39
+8,Screens,27in 4K Gaming Monitor,439,171205.61
+8,Screens,27in FHD Monitor,490,73495.1
+8,Screens,34in Ultrawide Monitor,378,143636.22
+8,Screens,Flatscreen TV,331,99300.0
+9,Cables and batteries,AA Batteries (4-pack),1770,6796.8
+9,Cables and batteries,AAA Batteries (4-pack),1922,5746.78
+9,Cables and batteries,Lightning Charging Cable,1428,21348.6
+9,Cables and batteries,USB-C Charging Cable,1591,19012.45
+9,Headphones,Apple Airpods Headphones,965,144750.0
+9,Headphones,Bose SoundSport Headphones,828,82791.72
+9,Headphones,Wired Headphones,1300,15587.0
+9,Home appliances,LG Dryer,30,18000.0
+9,Home appliances,LG Washing Machine,46,27600.0
+9,Laptops,Macbook Pro Laptop,287,487900.0
+9,Laptops,ThinkPad Laptop,249,248997.51
+9,Phones,Google Phone,341,204600.0
+9,Phones,Vareebadd Phone,126,50400.0
+9,Phones,iPhone,397,277900.0
+9,Screens,20in Monitor,277,30467.23
+9,Screens,27in 4K Gaming Monitor,381,148586.19
+9,Screens,27in FHD Monitor,481,72145.19
+9,Screens,34in Ultrawide Monitor,378,143636.22
+9,Screens,Flatscreen TV,294,88200.0
+10,Cables and batteries,AA Batteries (4-pack),2939,11285.76
+10,Cables and batteries,AAA Batteries (4-pack),3357,10037.43
+10,Cables and batteries,Lightning Charging Cable,2564,38331.8
+10,Cables and batteries,USB-C Charging Cable,2662,31810.9
+10,Headphones,Apple Airpods Headphones,1669,250350.0
+10,Headphones,Bose SoundSport Headphones,1462,146185.38
+10,Headphones,Wired Headphones,2270,27217.3
+10,Home appliances,LG Dryer,50,30000.0
+10,Home appliances,LG Washing Machine,61,36600.0
+10,Laptops,Macbook Pro Laptop,525,892500.0
+10,Laptops,ThinkPad Laptop,461,460995.39
+10,Phones,Google Phone,597,358200.0
+10,Phones,Vareebadd Phone,203,81200.0
+10,Phones,iPhone,716,501200.0
+10,Screens,20in Monitor,428,47075.72
+10,Screens,27in 4K Gaming Monitor,722,281572.78
+10,Screens,27in FHD Monitor,789,118342.11
+10,Screens,34in Ultrawide Monitor,671,254973.29
+10,Screens,Flatscreen TV,523,156900.0
+11,Cables and batteries,AA Batteries (4-pack),2624,10076.16
+11,Cables and batteries,AAA Batteries (4-pack),3021,9032.79
+11,Cables and batteries,Lightning Charging Cable,2207,32994.65
+11,Cables and batteries,USB-C Charging Cable,2248,26863.6
+11,Headphones,Apple Airpods Headphones,1512,226800.0
+11,Headphones,Bose SoundSport Headphones,1249,124887.51
+11,Headphones,Wired Headphones,1928,23116.72
+11,Home appliances,LG Dryer,56,33600.0
+11,Home appliances,LG Washing Machine,53,31800.0
+11,Laptops,Macbook Pro Laptop,440,748000.0
+11,Laptops,ThinkPad Laptop,374,373996.26
+11,Phones,Google Phone,492,295200.0
+11,Phones,Vareebadd Phone,177,70800.0
+11,Phones,iPhone,665,465500.0
+11,Screens,20in Monitor,420,46195.8
+11,Screens,27in 4K Gaming Monitor,575,224244.25
+11,Screens,27in FHD Monitor,718,107692.82
+11,Screens,34in Ultrawide Monitor,551,209374.49
+11,Screens,Flatscreen TV,459,137700.0
+12,Cables and batteries,AA Batteries (4-pack),3719,14280.96
+12,Cables and batteries,AAA Batteries (4-pack),4238,12671.62
+12,Cables and batteries,Lightning Charging Cable,3081,46060.95
+12,Cables and batteries,USB-C Charging Cable,3249,38825.55
+12,Headphones,Apple Airpods Headphones,2071,310650.0
+12,Headphones,Bose SoundSport Headphones,1820,181981.8
+12,Headphones,Wired Headphones,2740,32852.6
+12,Home appliances,LG Dryer,86,51600.0
+12,Home appliances,LG Washing Machine,80,48000.0
+12,Laptops,Macbook Pro Laptop,643,1093100.0
+12,Laptops,ThinkPad Laptop,537,536994.63
+12,Phones,Google Phone,715,429000.0
+12,Phones,Vareebadd Phone,284,113600.0
+12,Phones,iPhone,906,634200.0
+12,Screens,20in Monitor,569,62584.31
+12,Screens,27in 4K Gaming Monitor,862,336171.38
+12,Screens,27in FHD Monitor,962,144290.38
+12,Screens,34in Ultrawide Monitor,848,322231.52
+12,Screens,Flatscreen TV,664,199200.0
