@@ -8,6 +8,8 @@
 
 ## The dashboard
 
+**[Open the live dashboard](https://electronics-sales-dashboard.streamlit.app/)**
+
 Four tabs answer one question each: what drives revenue, what earns the money, whether phone buyers add extras, and where and when people buy. A slider shows what would happen if more phone buyers added headphones.
 
 ![The web dashboard showing yearly revenue, orders and average order value](images/app.png)
